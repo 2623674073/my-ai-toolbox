@@ -21,7 +21,7 @@
 - 图片与视频生成
 - 工作效率与任务规划
 
-[进入 Prompts](./prompts/)
+[进入 Prompts](./1prompts/)
 
 ### 02. Skills — Agent 技能库
 
@@ -32,7 +32,7 @@
 - 通用 Agent Skills
 - Skill 开发模板
 
-[进入 Skills](./skills/)
+[进入 Skills](./2skills/)
 
 ### 03. Tools — 开发工具箱
 
@@ -45,7 +45,7 @@
 - 开发环境配置
 - 实用工具集合
 
-[进入 Tools](./tools/)
+[进入 Tools](./3tools/)
 
 ### 04. Engineering — 工程实践
 
@@ -58,7 +58,7 @@
 - 性能优化
 - 开发规范与最佳实践
 
-[进入 Engineering](./engineering/)
+[进入 Engineering](./4engineering/)
 
 ### 05. Knowledge — 技术知识库
 
@@ -71,7 +71,7 @@
 - Infrastructure：基础设施
 - Deployment：模型部署与推理
 
-[进入 Knowledge](./knowledge/)
+[进入 Knowledge](./5knowledge/)
 
 ### 06. Reviews — 复盘与思考
 
@@ -82,7 +82,7 @@
 - 技术实践复盘
 - 个人思考
 
-[进入 Reviews](./reviews/)
+[进入 Reviews](./6reviews/)
 
 ### 07. Resources — 优质资源
 
@@ -94,7 +94,7 @@
 - 教程与课程
 - 技术博客与资讯
 
-[进入 Resources](./resources/)
+[进入 Resources](./7resources/)
 
 ## 内容管理原则
 
@@ -138,7 +138,7 @@ cd my-ai-toolbox
 
 ## License
 
-代码部分采用 MIT License。
+代码部分采用 Apache License。
 
 其他原创文档和知识内容的使用与转载，请保留来源及作者信息。第三方引用内容遵循其原始许可协议。
 
